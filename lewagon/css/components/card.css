@@ -1,0 +1,33 @@
+/*GRID */
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+/*CARD*/
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 20px;
+  margin: 10px;
+
+  flex-basis: 250px;
+  flex-grow: 1;
+  
+  border-radius: 8px;
+  background-color: white;
+}
+
+.card img {
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin-top: 15px;
+}
